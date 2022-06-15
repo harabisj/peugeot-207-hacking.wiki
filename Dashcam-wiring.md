@@ -22,13 +22,24 @@ In order to get access to the power from battery by the least invasive way I got
 
 ## Central lock button
 
-To keep everything in design I chose to use same kind of button you can find on the bottom of the central dashboard. It is typically used to control central locking, parking assistant, ESP etc.
+To keep everything in design I chose to use same kind of button you can find on the bottom of the central dashboard. It is typically used to control central locking, parking assistant, ESP etc. Part number of this button is `96570636XT`.
 
 ![Central lock buttons on dashboard](https://user-images.githubusercontent.com/50618887/173880852-aad677e0-f8dd-470f-834a-411ea7d8b1ac.png)
 
 I got the new button from local junkyard for 100 CZK (~4.22 USD).
 
 ![The new button](https://user-images.githubusercontent.com/50618887/173881744-1acc9f87-55fe-4ffe-9798-48ca4cec4d68.png)
+
+I also figured out the pinout of this button:
+
+![20220614_141834292_iOS](https://user-images.githubusercontent.com/50618887/173892630-6fb4f7fc-7278-4b18-8813-9a450acace9c.png)
+
+| Pin |      Color     |     Meaning    |
+|:---:|:--------------:|:--------------:|
+|  1  |     Orange     | Indication LED |
+|  3  | Green / yellow |  Common ground |
+|  4  |      Blue      |    Backlight   |
+|  6  |       Red      |     Switch     |
 
 ## Bistable relay
 
